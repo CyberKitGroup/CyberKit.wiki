@@ -12,8 +12,7 @@ No, all three of these methods require modifying a property list in the system d
 
 There are three methods to choose from! The automatic method is recommended, but the others are also listed for historical reasons, non-jailbroken users, and more in-depth understanding.
 
-<details>
-<summary>Automatic Method (easy)</summary>
+#### Automatic Method (easy)
 
 1. Obtain the PlistBuddy dependency.
     1. If your jailbreak comes with the Procursus repo, you should be good to go.
@@ -25,10 +24,7 @@ There are three methods to choose from! The automatic method is recommended, but
 5. Feel free to remove the jetsam configurator package now (and the dependencies if you so desire).
 6. Perform a full reboot and rejailbreak. (Jetsam configuration will NOT work until you do this.)
 
-</details>
-
-<details>
-<summary>Semi-automatic Method (medium)</summary>
+#### Semi-automatic Method (medium)
 
 For the purposes of this method, "computer" means a device running Linux in [Darling](https://github.com/darlinghq/darling)'s shell or a device running macOS.
 
@@ -41,10 +37,7 @@ In this method, you should identify the [internal name](https://www.theiphonewik
 5. Replace the original file with the file you modified using the script.
 8. Perform a full reboot and rejailbreak. Your changes will NOT work until you do this.
 
-</details>
-
-<details>
-<summary>Manual Method (hard)</summary>
+#### Manual Method (hard)
 
 In this method, you should identify the [internal name](https://www.theiphonewiki.com/wiki/Models) of your device. You will replace the XXXX in step 2 with the characters before the AP in that name (e.g. J307 in J307AP).
 
@@ -70,5 +63,3 @@ In this method, you should identify the [internal name](https://www.theiphonewik
 </details>
 
 8. After saving, a full reboot and rejailbreak is required for these changes to take effect.
-
-</details>
