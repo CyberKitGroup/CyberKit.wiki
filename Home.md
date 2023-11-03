@@ -21,7 +21,26 @@ There's a separate wiki page on this [here](https://github.com/UInt2048/CyberKit
 
 ## What iOS versions are supported?
 
-Definitions:
+Some values may be extrapolated from reports or presumed, rather than directly observed. Please report if this table is erroneous in any way.
+
+The meaning of symbols within are explained below the table.
+
+| Release Name |  iOS 11   |  iOS 12   |  iOS 13   |  iOS 14   |  iOS 15+  |  iOS 15-  |  iOS 16+  |  iOS 16-  |  iOS 17   |
+| :----------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
+| v0.0.1 alpha | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
+| v0.0.2 alpha | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
+| v0.0.3 alpha | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
+| v0.0.4 alpha | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
+| v0.0.5 alpha | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
+| v0.0.6 alpha | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
+| v0.0.7 alpha | &#x0274C; | &#x1F53A; | &#x1F53A; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
+| v0.0.8 alpha | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
+| v0.0.9 alpha | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; |
+| (Dev branch) | &#x02753; | &#x1F949; | &#x1F948; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; |
+
+### Explanations
+
+If you encounter something specific in a CyberKit build, even if it matches this chart, and you neither see it in the open issues nor a known issue for the release in question, please report the issue regardless.
 
 |  Symbol   | Definition
 | :-------: | :---------
@@ -39,17 +58,6 @@ This table only applies if you are jailbroken or have TrollStore.
 
 Please note that iOS and iPadOS are considered equivalent in CyberKit.
 
-Some values may be extrapolated from reports or presumed, rather than directly observed. Please report if this table is erroneous in any way.
+### wen eta
 
-| Release Name |  iOS 11   |  iOS 12   |  iOS 13   |  iOS 14   |  iOS 15+  |  iOS 15-  |  iOS 16+  |  iOS 16-  |  iOS 17   |
-| :----------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
-| v0.0.1 alpha | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
-| v0.0.2 alpha | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
-| v0.0.3 alpha | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
-| v0.0.4 alpha | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
-| v0.0.5 alpha | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
-| v0.0.6 alpha | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
-| v0.0.7 alpha | &#x0274C; | &#x1F53A; | &#x1F53A; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
-| v0.0.8 alpha | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
-| v0.0.9 alpha | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; |
-| (Dev branch) | &#x02753; | &#x1F949; | &#x1F948; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; |
+CyberKit is an entirely free and open source project worked on in my spare time, and is not funded at all to support its development. It's not required that you respect this, but all questions asking for an ETA for a higher level of support will be directed here to get the answer "s0n".
