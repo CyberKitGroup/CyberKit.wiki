@@ -22,7 +22,7 @@ There are three methods to choose from! The automatic method is recommended, but
 3. Install CyberKit Jetsam Configurator from my repo.
 4. You should see the output "You can safely uninstall CyberKit Jetsam Configurator now." without errors preceding it.
 5. Feel free to remove the jetsam configurator package now (and the dependencies if you so desire).
-6. Perform a full reboot and rejailbreak. (Jetsam configuration will NOT work until you do this.)
+6. Perform a full reboot (NOT a userspace reboot) and rejailbreak. (Jetsam configuration will NOT work until you do this.)
 
 #### Semi-automatic Method (medium)
 
@@ -35,7 +35,7 @@ In this method, you should identify the [internal name](https://www.theiphonewik
 3. Download [jetsamfix.sh](https://gist.github.com/UInt2048/387f8e41703b752a5c9663ec3c8e8379) on your computer.
 4. Run the script on your computer, e.g. `./jetsamfix.sh com.apple.jetsamproperties.XXXX.plist`
 5. Replace the original file with the file you modified using the script.
-8. Perform a full reboot and rejailbreak. Your changes will NOT work until you do this.
+8. Perform a full reboot (NOT a userspace reboot) and rejailbreak. Your changes will NOT work until you do this.
 
 #### Manual Method (hard)
 
@@ -62,4 +62,4 @@ In this method, you should identify the [internal name](https://www.theiphonewik
 ![IMG_2366](https://github.com/UInt2048/CyberKit/assets/46784000/908f3d70-b503-4d36-a0a5-ab9833f98da8)
 </details>
 
-8. After saving, a full reboot and rejailbreak is required for these changes to take effect.
+8. After saving, a full reboot (NOT a userspace reboot) and rejailbreak is required for these changes to take effect.
