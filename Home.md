@@ -13,6 +13,18 @@ CyberKit is [distributed](https://github.com/UInt2048/CyberKit/releases) as two 
 * MobileMiniBrowser is basically the most barebones browser you can imagine, with virtually zero features beyond CyberKit itself.
 * Fennec is a compiled version of the iOS Mozilla Firefox browser, altered to use CyberKit instead of WebKit.
 
+### What do I download?
+
+There's a lot of files in the assets dropdown (you may need to click "Show all assets" to see them all).
+
+* Files beginning with "com.matthewbenedict.ios.fennec" are releases of Fennec.
+* Files beginning with "com.matthewbenedict.mobileminibrowser" are releases of MobileMiniBrowser.
+* For DEB files, the next character will be + or -. + indicates rootful releases and - indicates rootless releases.
+* After that, the number is the major iOS version it was built for. You should install the one that matches yours.
+* The remaining characters are version information.
+
+If you're jailbroken, you might install through the repo: https://uint2048.github.io/
+
 ### I'm installing a version before 0.0.9 alpha. Why doesn't it work?
 
 Versions of CyberKit before 0.0.9 alpha additionally have to do legacy jetsam configuration before installing.
