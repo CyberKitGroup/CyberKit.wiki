@@ -33,26 +33,28 @@ There's a separate wiki page on this [here](https://github.com/UInt2048/CyberKit
 
 ## What iOS versions are supported?
 
-Some values may be extrapolated from reports or presumed, rather than directly observed. Please report if this table is erroneous in any way.
+Some values are extrapolated from reports or presumed, rather than directly observed. Please report if this table is erroneous in any way.
 
 The meaning of symbols within are explained below the table.
 
-| Release Name |  iOS 11   |  iOS 12   |  iOS 13   |  iOS 14   |  iOS 15+  |  iOS 15-  |  iOS 16+  |  iOS 16-  |  iOS 17   |
-| :----------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
-| v0.0.1 alpha | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
-| v0.0.2 alpha | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
-| v0.0.3 alpha | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
-| v0.0.4 alpha | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
-| v0.0.5 alpha | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
-| v0.0.6 alpha | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
-| v0.0.7 alpha | &#x0274C; | &#x1F53A; | &#x1F53A; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
-| v0.0.8 alpha | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F948; | &#x1F948; | &#x1F53B; | &#x1F948; | &#x1F53B; | &#x0274C; |
-| v0.0.9 alpha | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; |
-| (Dev branch) | &#x02753; | &#x1F949; | &#x1F948; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; |
+|  iOS 10   |  iOS 11   |  iOS 12   |  iOS 13   |  iOS 14   |  iOS 15   |  iOS 16   |  iOS 17   | Release Name |
+| :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :----------: |
+| &#x0274C; | &#x02753; | &#x1F949; | &#x1F948; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | *Dev branch* |
+| &#x0274C; | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | [v0.0.9 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.9-alpha) |
+| &#x0274C; | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F948; | &#x1F53D; | &#x1F53D; | &#x0274C; | [v0.0.8 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.8-alpha) |
+| &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F53A; | &#x1F948; | &#x1F53D; | &#x1F53D; | &#x0274C; | [v0.0.7 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.7-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F53D; | &#x1F53D; | &#x0274C; | [v0.0.6 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.6-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F53D; | &#x1F53D; | &#x0274C; | [v0.0.5 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.5-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F53D; | &#x1F53D; | &#x0274C; | [v0.0.4 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.4-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F53D; | &#x1F53D; | &#x0274C; | [v0.0.3 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.3-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F53D; | &#x1F53D; | &#x0274C; | [v0.0.2 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.2-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F53D; | &#x1F53D; | &#x0274C; | [v0.0.1 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.1-alpha) |
 
 ### Explanations
 
 If you encounter something specific in a CyberKit build, even if it matches this chart, and you neither see it in the open issues nor a known issue for the release in question, please report the issue regardless.
+
+Legacy jetsam configuration is considered part of installation for builds that require it.
 
 |  Symbol   | Definition
 | :-------: | :---------
@@ -61,6 +63,7 @@ If you encounter something specific in a CyberKit build, even if it matches this
 | &#x1F949; | Pre-alpha support (significant bugs prevent visiting most sites, but it has been observed to display a specific webpage)
 | &#x1F53A; | Not supported (installation always succeeds, but CyberKit always fails)
 | &#x02753; | Untested (behavior unknown, CyberKit is presumed to fail)
+| &#x1F53D; | Not supported (equivalent to &#x1F948; on rootful and &#x1F53B; on rootless)
 | &#x1F53B; | Not supported (installation exists, but never succeeds)
 | &#x0274C; | No attempt to support (no installation exists)
 |     +     | Rootful
