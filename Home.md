@@ -41,14 +41,14 @@ The meaning of symbols within are explained below the table.
 | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :----------: |
 | &#x0274C; | &#x02753; | &#x1F949; | &#x1F948; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | *Dev branch* |
 | &#x0274C; | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | [v0.0.9 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.9-alpha) |
-| &#x0274C; | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F948; | &#x1F53D; | &#x1F53D; | &#x0274C; | [v0.0.8 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.8-alpha) |
-| &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F53A; | &#x1F948; | &#x1F53D; | &#x1F53D; | &#x0274C; | [v0.0.7 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.7-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F53D; | &#x1F53D; | &#x0274C; | [v0.0.6 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.6-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F53D; | &#x1F53D; | &#x0274C; | [v0.0.5 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.5-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F53D; | &#x1F53D; | &#x0274C; | [v0.0.4 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.4-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F53D; | &#x1F53D; | &#x0274C; | [v0.0.3 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.3-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F53D; | &#x1F53D; | &#x0274C; | [v0.0.2 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.2-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F53D; | &#x1F53D; | &#x0274C; | [v0.0.1 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.1-alpha) |
+| &#x0274C; | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F948; | &#x1F534; | &#x1F53D; | &#x0274C; | [v0.0.8 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.8-alpha) |
+| &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F53A; | &#x1F948; | &#x1F534; | &#x1F53D; | &#x0274C; | [v0.0.7 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.7-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F534; | &#x1F53D; | &#x0274C; | [v0.0.6 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.6-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F534; | &#x1F53D; | &#x0274C; | [v0.0.5 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.5-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F53D; | &#x0274C; | [v0.0.4 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.4-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F53D; | &#x0274C; | [v0.0.3 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.3-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F53D; | &#x0274C; | [v0.0.2 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.2-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F53D; | &#x0274C; | [v0.0.1 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.1-alpha) |
 
 ### Explanations
 
@@ -61,9 +61,9 @@ Legacy jetsam configuration is considered part of installation for builds that r
 | &#x1F947; | Beta support (relatively inconsequential bugs may exist, but it can be used as a primary browser)
 | &#x1F948; | Alpha support (somewhat significant bugs impact usability, but it can visit sites)
 | &#x1F949; | Pre-alpha support (significant bugs prevent visiting most sites, but it has been observed to display a specific webpage)
-| &#x1F53A; | Not supported (installation always succeeds, but CyberKit always fails)
 | &#x02753; | Untested (behavior unknown, CyberKit is presumed to fail)
-| &#x1F53D; | Not supported (equivalent to &#x1F948; on rootful and &#x1F53B; on rootless)
+| &#x1F53A; | Not supported (installation always succeeds, but CyberKit always fails)
+| &#x1F534; | Not supported (installation conditionally succeeds, but CyberKit always fails)
 | &#x1F53B; | Not supported (installation exists, but never succeeds)
 | &#x0274C; | No attempt to support (no installation exists)
 |     +     | Rootful
