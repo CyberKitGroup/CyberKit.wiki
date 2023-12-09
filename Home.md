@@ -41,14 +41,14 @@ The meaning of symbols within are explained below the table.
 | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :----------: |
 | &#x0274C; | &#x02753; | &#x1F949; | &#x1F948; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | *Dev branch* |
 | &#x0274C; | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | [v0.0.9 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.9-alpha) |
-| &#x0274C; | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F948; | &#x1F534; | &#x1F53D; | &#x0274C; | [v0.0.8 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.8-alpha) |
-| &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F53A; | &#x1F948; | &#x1F534; | &#x1F53D; | &#x0274C; | [v0.0.7 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.7-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F534; | &#x1F53D; | &#x0274C; | [v0.0.6 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.6-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F534; | &#x1F53D; | &#x0274C; | [v0.0.5 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.5-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F53D; | &#x0274C; | [v0.0.4 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.4-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F53D; | &#x0274C; | [v0.0.3 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.3-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F53D; | &#x0274C; | [v0.0.2 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.2-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F53D; | &#x0274C; | [v0.0.1 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.1-alpha) |
+| &#x0274C; | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.8 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.8-alpha) |
+| &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F53A; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.7 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.7-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.6 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.6-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.5 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.5-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.4 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.4-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.3 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.3-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.2 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.2-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.1 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.1-alpha) |
 
 ### Explanations
 
