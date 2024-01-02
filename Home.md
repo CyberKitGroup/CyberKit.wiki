@@ -25,6 +25,13 @@ There's a lot of files in the assets dropdown (you may need to click "Show all a
 
 If you're jailbroken, you might install through the repo: https://uint2048.github.io/
 
+### Why is there no Fennec release available?
+If CyberKit has reached alpha support for an iOS version and the CyberKit version is v0.0.6 alpha or later, a Fennec release exists.
+
+Fennec releases will expose even more bugs of CyberKit than the barebones MobileMiniBrowser. It would make no sense to even try to work on these minor things when they can't really be tested until alpha support.
+
+If you think this inconveniences you, CyberKit isn't ready for you to install yet anyways.
+
 ### I'm installing a version before 0.0.9 alpha. Why doesn't it work?
 
 Versions of CyberKit before 0.0.9 alpha additionally have to do legacy jetsam configuration before installing.
