@@ -32,6 +32,8 @@ Fennec releases will expose even more bugs of CyberKit than the barebones Mobile
 
 If you think this inconveniences you, CyberKit isn't ready for you to install yet anyways.
 
+Nightly builds may or may not have a Fennec release regardless of whether the release does, for my convenience.
+
 ### I'm installing a version before 0.0.9 alpha. Why doesn't it work?
 
 Versions of CyberKit before 0.0.9 alpha additionally have to do legacy jetsam configuration before installing.
