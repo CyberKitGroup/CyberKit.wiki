@@ -10,8 +10,8 @@ CyberKit is a drop-in replacement for WebKit, thanks to Apple open sourcing WebK
 
 CyberKit is [distributed](https://github.com/UInt2048/CyberKit/releases) as two test browsers, rather than attempting to replace the system implementation of WebKit.
 
-* MobileMiniBrowser is basically the most barebones browser you can imagine, with virtually zero features beyond CyberKit itself.
-* Fennec is a compiled version of the iOS Mozilla Firefox browser, altered to use CyberKit instead of WebKit.
+* MobileMiniBrowser is basically the most barebones browser you can imagine, made by WebKit for testing, with virtually zero features beyond CyberKit itself.
+* Fennec is a compiled version of the [iOS Mozilla Firefox browser](https://github.com/UInt2048/firefox-ios), altered to use CyberKit instead of WebKit.
 
 ### What do I download?
 
