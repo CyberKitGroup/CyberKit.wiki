@@ -46,17 +46,17 @@ Some values are extrapolated from reports or presumed, rather than directly obse
 
 The meaning of symbols within are explained below the table.
 
-|  iOS 10   |  iOS 11   |  iOS 12   |  iOS 13   |  iOS 14   |  iOS 15   |  iOS 16   |  iOS 17   | Release Name |
-| :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :----------: |
-| &#x0274C; | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F948; | &#x1F948; | &#x1F948; | &#x1F948; | [v0.0.9 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.9-alpha) |
-| &#x0274C; | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.8 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.8-alpha) |
-| &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F53A; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.7 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.7-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.6 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.6-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.5 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.5-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.4 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.4-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.3 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.3-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.2 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.2-alpha) |
-| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.1 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.1-alpha) |
+|  iOS 10   |  iOS 11   |  iOS 12   |  iOS 13   |  iOS 14   |  iOS 15   |  iOS 16   |  iOS 17   |  iOS 18   | Release Name |
+| :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :----------: |
+| &#x0274C; | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F948; | &#x1F948; | &#x1F948; | &#x0274C; | &#x0274C; | [v0.0.9 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.9-alpha) |
+| &#x0274C; | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | &#x0274C; | [v0.0.8 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.8-alpha) |
+| &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F53A; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | &#x0274C; | [v0.0.7 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.7-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | &#x0274C; | [v0.0.6 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.6-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | &#x0274C; | [v0.0.5 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.5-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | &#x0274C; | [v0.0.4 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.4-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | &#x0274C; | [v0.0.3 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.3-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | &#x0274C; | [v0.0.2 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.2-alpha) |
+| &#x0274C; | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | &#x0274C; | [v0.0.1 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.1-alpha) |
 
 ### Explanations
 
