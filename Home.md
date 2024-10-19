@@ -48,8 +48,7 @@ The meaning of symbols within are explained below the table.
 
 |  iOS 10   |  iOS 11   |  iOS 12   |  iOS 13   |  iOS 14   |  iOS 15   |  iOS 16   |  iOS 17   | Release Name |
 | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :----------: |
-| &#x0274C; | &#x02753; | &#x1F949; | &#x1F948; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | *Dev branch* |
-| &#x0274C; | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F947; | &#x1F947; | &#x1F947; | &#x1F947; | [v0.0.9 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.9-alpha) |
+| &#x0274C; | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F948; | &#x1F948; | &#x1F948; | &#x1F948; | [v0.0.9 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.9-alpha) |
 | &#x0274C; | &#x0274C; | &#x1F949; | &#x1F948; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.8 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.8-alpha) |
 | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F53A; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.7 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.7-alpha) |
 | &#x0274C; | &#x0274C; | &#x0274C; | &#x1F53A; | &#x1F948; | &#x1F534; | &#x1F534; | &#x0274C; | [v0.0.6 alpha](https://github.com/UInt2048/CyberKit/releases/tag/v0.0.6-alpha) |
