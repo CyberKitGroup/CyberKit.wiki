@@ -2,7 +2,7 @@ Beginning in CyberKit 0.0.9 nightly, CyberKit is a drop-in replacement for WebKi
 
 This tutorial exists for portability to transform a browser built for WebKit (such as all browsers on the App Store before iOS 17.4) and injects CyberKit into it, and for informational purposes about how this works.
 
-If you're on macOS, you can go look at `Tools/MobileMiniBrowser/script_fakesigner.sh` which will automate this process. This code is self-documenting.
+If you're on macOS, you can go look at `Tools/Scripts/fakesign/script_fakesigner.sh` which will automate this process. This code is self-documenting.
 
 To use this tutorial, you will need the built-in macOS commands `ar`, `otool`, and `install_name_tool`, as well as the Homebrew package `ldid`. I believe the Arch Linux packages `ar`, `llvm-otool`, `llvm-install-name-tool`, and `ldid` will also work.
 
